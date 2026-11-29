@@ -9,14 +9,14 @@
     "그늘: 건물 그림자 기하 모의(수목·차양 미반영)"
   ],
   "items": {
-    "dongseongro_2026-11-29": {
-      "max_delta": 9.2,
-      "n_ok": 8,
+    "dongseongro_2026-11-30": {
+      "max_delta": 3.1,
+      "n_ok": 5,
       "n": 29
     },
-    "beomeo_2026-11-29": {
-      "max_delta": 9.2,
-      "n_ok": 8,
+    "beomeo_2026-11-30": {
+      "max_delta": 3.2,
+      "n_ok": 5,
       "n": 29
     }
   }
