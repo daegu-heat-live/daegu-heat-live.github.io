@@ -10,13 +10,13 @@
   ],
   "items": {
     "dongseongro_2026-11-29": {
-      "max_delta": 10.3,
-      "n_ok": 9,
+      "max_delta": 11.1,
+      "n_ok": 14,
       "n": 29
     },
     "beomeo_2026-11-29": {
-      "max_delta": 10.3,
-      "n_ok": 9,
+      "max_delta": 11.1,
+      "n_ok": 14,
       "n": 29
     }
   }
