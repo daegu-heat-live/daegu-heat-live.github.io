@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-02T16:22:48+09:00",
+  "checked_at_kst": "2026-12-03T18:17:35+09:00",
   "key_configured": true,
   "source": "기상청 단기예보 조회서비스(공공데이터포털)",
   "source_url": "https://www.data.go.kr/data/15084084/openapi.do",
@@ -8,17 +8,16 @@
       "ok": true,
       "errors": [],
       "new": true,
-      "base_at_kst": "2026-12-02T15:00:00+09:00",
-      "received_at_utc": "2026-12-02T07:22:48+00:00",
-      "lag_min": 83
+      "base_at_kst": "2026-12-03T17:00:00+09:00",
+      "received_at_utc": "2026-12-03T09:17:35+00:00",
+      "lag_min": 78
     },
     "fcst": {
-      "ok": true,
-      "errors": [],
-      "new": true,
-      "base_at_kst": "2026-12-02T15:00:00+09:00",
-      "received_at_utc": "2026-12-02T07:22:48+00:00",
-      "lag_min": 83
+      "ok": false,
+      "errors": [
+        "북구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=20)"
+      ],
+      "last_ok_base_at_kst": "2026-12-02T15:00:00+09:00"
     }
   },
   "daily_shadows": "ready"
