@@ -1,24 +1,22 @@
 {
-  "checked_at_kst": "2026-12-12T17:51:31+09:00",
+  "checked_at_kst": "2026-12-13T10:01:23+09:00",
   "key_configured": true,
   "source": "기상청 단기예보 조회서비스(공공데이터포털)",
   "source_url": "https://www.data.go.kr/data/15084084/openapi.do",
   "feeds": {
     "ncst": {
-      "ok": true,
-      "errors": [],
-      "new": true,
-      "base_at_kst": "2026-12-12T17:00:00+09:00",
-      "received_at_utc": "2026-12-12T08:51:31+00:00",
-      "lag_min": 52
+      "ok": false,
+      "errors": [
+        "중구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtNcst?serviceKey=16053a4e16d18421721d046a2c633702d6015deea4d54587e43575dfb88852b1&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261213&base_time=0900&nx=89&ny=90 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7d707ffe6e70>, 'Connection to apis.data.go.kr timed out. (connect timeout=20)'))"
+      ],
+      "last_ok_base_at_kst": "2026-12-12T17:00:00+09:00"
     },
     "fcst": {
-      "ok": true,
-      "errors": [],
-      "new": true,
-      "base_at_kst": "2026-12-12T17:00:00+09:00",
-      "received_at_utc": "2026-12-12T08:51:31+00:00",
-      "lag_min": 52
+      "ok": false,
+      "errors": [
+        "중구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtFcst?serviceKey=16053a4e16d18421721d046a2c633702d6015deea4d54587e43575dfb88852b1&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261213&base_time=0930&nx=89&ny=90 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7d707e3ae090>, 'Connection to apis.data.go.kr timed out. (connect timeout=20)'))"
+      ],
+      "last_ok_base_at_kst": "2026-12-12T17:00:00+09:00"
     }
   },
   "daily_shadows": "ready"
