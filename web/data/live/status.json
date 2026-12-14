@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-13T23:21:08+09:00",
+  "checked_at_kst": "2026-12-14T14:18:38+09:00",
   "key_configured": true,
   "source": "기상청 단기예보 조회서비스(공공데이터포털)",
   "source_url": "https://www.data.go.kr/data/15084084/openapi.do",
@@ -8,14 +8,14 @@
       "ok": true,
       "errors": [],
       "new": true,
-      "base_at_kst": "2026-12-13T22:00:00+09:00",
-      "received_at_utc": "2026-12-13T14:21:09+00:00",
-      "lag_min": 81
+      "base_at_kst": "2026-12-14T13:00:00+09:00",
+      "received_at_utc": "2026-12-14T05:18:38+00:00",
+      "lag_min": 79
     },
     "fcst": {
       "ok": false,
       "errors": [
-        "동구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtFcst?serviceKey=16053a4e16d18421721d046a2c633702d6015deea4d54587e43575dfb88852b1&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261213&base_time=2230&nx=90&ny=92 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
+        "중구: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
       "last_ok_base_at_kst": "2026-12-12T17:00:00+09:00"
     }
