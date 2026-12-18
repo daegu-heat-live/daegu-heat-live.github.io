@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-19T04:04:32+09:00",
+  "checked_at_kst": "2026-12-19T07:44:13+09:00",
   "key_configured": true,
   "source": "기상청 단기예보 조회서비스(공공데이터포털)",
   "source_url": "https://www.data.go.kr/data/15084084/openapi.do",
@@ -8,9 +8,9 @@
       "ok": true,
       "errors": [],
       "new": true,
-      "base_at_kst": "2026-12-19T03:00:00+09:00",
-      "received_at_utc": "2026-12-18T19:04:32+00:00",
-      "lag_min": 65
+      "base_at_kst": "2026-12-19T07:00:00+09:00",
+      "received_at_utc": "2026-12-18T22:44:13+00:00",
+      "lag_min": 44
     },
     "fcst": {
       "ok": false,
