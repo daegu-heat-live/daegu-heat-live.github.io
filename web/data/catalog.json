@@ -200,15 +200,15 @@
       ],
       "crs": "계산 EPSG:5179, 배포 EPSG:4326",
       "row_count": {
-        "dongseongro": 45,
-        "beomeo": 45
+        "dongseongro": 5,
+        "beomeo": 5
       },
       "quality_note": "평탄 지면·불투명 각기둥 가정. 높이 미확인 건물 제외로 그늘 과소 추정(하한).",
       "version": "shapely-flat-v1",
       "status": "ok",
       "layer_kind": "simulation",
       "retrieved_at": "2026-11-11T05:32:28+00:00",
-      "updated_at": "2026-12-20T19:00:15+00:00"
+      "updated_at": "2026-11-11T07:38:11+00:00"
     },
     "D07_trees": {
       "name": "가로수 위치(임시: OSM natural=tree) — 산림청 가로수 현황 적용 대기",
@@ -349,7 +349,7 @@
       "status": "ok",
       "layer_kind": "simulation",
       "retrieved_at": "2026-11-11T07:34:35+00:00",
-      "updated_at": "2026-12-20T19:01:05+00:00"
+      "updated_at": "2026-12-20T22:15:03+00:00"
     }
   }
 }
