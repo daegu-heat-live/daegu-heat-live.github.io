@@ -1,20 +1,21 @@
 {
-  "checked_at_kst": "2026-12-22T13:17:52+09:00",
+  "checked_at_kst": "2026-12-22T20:49:51+09:00",
   "key_configured": true,
   "source": "기상청 단기예보 조회서비스(공공데이터포털)",
   "source_url": "https://www.data.go.kr/data/15084084/openapi.do",
   "feeds": {
     "ncst": {
-      "ok": false,
-      "errors": [
-        "중구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtNcst?serviceKey=16053a4e16d18421721d046a2c633702d6015deea4d54587e43575dfb88852b1&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261222&base_time=1200&nx=89&ny=90 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f09353a14f0>, 'Connection to apis.data.go.kr timed out. (connect timeout=20)'))"
-      ],
-      "last_ok_base_at_kst": "2026-12-22T08:00:00+09:00"
+      "ok": true,
+      "errors": [],
+      "new": true,
+      "base_at_kst": "2026-12-22T20:00:00+09:00",
+      "received_at_utc": "2026-12-22T11:49:51+00:00",
+      "lag_min": 50
     },
     "fcst": {
       "ok": false,
       "errors": [
-        "중구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtFcst?serviceKey=16053a4e16d18421721d046a2c633702d6015deea4d54587e43575dfb88852b1&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261222&base_time=1230&nx=89&ny=90 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f0935339130>, 'Connection to apis.data.go.kr timed out. (connect timeout=20)'))"
+        "중구: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1360000/VilageFcstInfoService_2.0/getUltraSrtFcst?serviceKey=16053a4e16d18421721d046a2c633702d6015deea4d54587e43575dfb88852b1&pageNo=1&numOfRows=1000&dataType=JSON&base_date=20261222&base_time=2030&nx=89&ny=90 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
       ],
       "last_ok_base_at_kst": "2026-12-21T15:00:00+09:00"
     }
