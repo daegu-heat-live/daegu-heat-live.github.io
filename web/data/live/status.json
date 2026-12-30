@@ -1,5 +1,5 @@
 {
-  "checked_at_kst": "2026-12-30T18:59:50+09:00",
+  "checked_at_kst": "2026-12-31T02:39:43+09:00",
   "key_configured": true,
   "source": "기상청 단기예보 조회서비스(공공데이터포털)",
   "source_url": "https://www.data.go.kr/data/15084084/openapi.do",
@@ -8,14 +8,14 @@
       "ok": true,
       "errors": [],
       "new": true,
-      "base_at_kst": "2026-12-30T18:00:00+09:00",
-      "received_at_utc": "2026-12-30T09:59:50+00:00",
-      "lag_min": 60
+      "base_at_kst": "2026-12-31T01:00:00+09:00",
+      "received_at_utc": "2026-12-30T17:39:43+00:00",
+      "lag_min": 100
     },
     "fcst": {
       "ok": false,
       "errors": [
-        "동구: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "중구: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       ],
       "last_ok_base_at_kst": "2026-12-27T03:00:00+09:00"
     }
