@@ -11,12 +11,12 @@
   "items": {
     "dongseongro_2027-01-02": {
       "max_delta": null,
-      "n_ok": 0,
+      "n_ok": 1,
       "n": 29
     },
     "beomeo_2027-01-02": {
       "max_delta": null,
-      "n_ok": 0,
+      "n_ok": 1,
       "n": 29
     }
   }
